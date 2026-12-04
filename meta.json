@@ -1,0 +1,93 @@
+{
+ "id": "w134",
+ "repo": "tsumashiro-gire",
+ "repository": "https://github.com/boku-kai/tsumashiro-gire",
+ "title": "端白切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/094.jpg",
+     "thumb": "ndl/1017892/thumbs/094.jpg",
+     "frame": 94,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000094",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      696,
+      512,
+      1144,
+      1464
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1179359",
+   "title": "複製本 (1932 年)",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1179359",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1179359/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1179359/images/038.jpg",
+     "thumb": "ndl/1179359/thumbs/038.jpg",
+     "frame": 38,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000038",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      1227,
+      1036,
+      1993,
+      3285
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/085.jpg",
+     "thumb": "ndl/1907743/thumbs/085.jpg",
+     "frame": 85,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000085",
+     "width": 2716,
+     "height": 3877,
+     "rect": [
+      502,
+      732,
+      1676,
+      2132
+     ]
+    }
+   ]
+  }
+ ]
+}
